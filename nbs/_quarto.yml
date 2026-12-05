@@ -35,7 +35,7 @@ format:
       body-width: 1000px
     toc: true
     
-# This file is a template. `just copy_quarto` fills bthek1 and ROS2_docs from each
+# This file is a template. `just copy_quarto` fills bthek1 and ROS2_Docs from each
 # submodule's .gitmodules URL, so every site links to its own GitHub repo. Quarto
 # cannot do this itself: a {{< meta >}} shortcode in a navbar or footer href is
 # left unexpanded (tested on Quarto 1.10).
@@ -118,10 +118,12 @@ website:
           href: https://bthek1.github.io/Electrical_Docs/
         - text: "Python Docs"
           href: https://bthek1.github.io/Python_Docs/
+        - text: "C# Docs"
+          href: https://bthek1.github.io/CSharp_Docs/
         - text: "Nbdev Automation"
           href: https://bthek1.github.io/nbdevAuto/
         - text: "ROS2 Docs"
-          href: https://bthek1.github.io/ROS2_docs/
+          href: https://bthek1.github.io/ROS2_Docs/
 
     tools:
       - icon: github
@@ -129,16 +131,16 @@ website:
         menu:
           - text: "Source Code"
             icon: "code-slash"
-            href: "https://github.com/bthek1/ROS2_docs"
+            href: "https://github.com/bthek1/ROS2_Docs"
           - text: "Report a Bug"
             icon: "bug"
-            href: "https://github.com/bthek1/ROS2_docs/issues/new"
+            href: "https://github.com/bthek1/ROS2_Docs/issues/new"
           - text: "Ask a Question"
             icon: "chat-right-text"
-            href: "https://github.com/bthek1/ROS2_docs/issues/new"
+            href: "https://github.com/bthek1/ROS2_Docs/issues/new"
           - text: "All Issues"
             icon: "list-ul"
-            href: "https://github.com/bthek1/ROS2_docs/issues"
+            href: "https://github.com/bthek1/ROS2_Docs/issues"
       - icon: linkedin
         href: "https://www.linkedin.com/in/benedict-thekkel/"
         aria-label: Linkedin
@@ -149,7 +151,7 @@ website:
       - text: "About"
         href: "index.ipynb"
       - text: "FAQ"
-        href: "https://github.com/bthek1/ROS2_docs/issues"
+        href: "https://github.com/bthek1/ROS2_Docs/issues"
       - text: "License"
         href: "https://bthek1.github.io/bthek1_blog/index.html"
       - text: "Trademark"
@@ -158,7 +160,7 @@ website:
         
     right:
       - icon: github
-        href: "https://github.com/bthek1/ROS2_docs"
+        href: "https://github.com/bthek1/ROS2_Docs"
         aria-label: Github
       - icon: linkedin
         href: "https://www.linkedin.com/in/benedict-thekkel/"

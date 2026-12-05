@@ -15,8 +15,8 @@ classifiers = ["Natural Language :: English", "Intended Audience :: Developers",
 dependencies = ["numpy", "scipy", "pyecharts", "opencv-python-headless", "pillow"]
 
 [project.urls]
-Repository = "https://github.com/bthek1/ROS2_docs"
-Documentation = "https://bthek1.github.io/ROS2_docs"
+Repository = "https://github.com/bthek1/ROS2_Docs"
+Documentation = "https://bthek1.github.io/ROS2_Docs"
 
 [project.entry-points.nbdev]
 ROS2_docs = "ROS2_docs._modidx:d"
@@ -29,3 +29,4 @@ include = ["ROS2_docs"]
 
 [tool.nbdev]
 custom_sidebar = true
+title = "ROS2_Docs"
