@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "ROS2_Docs"
-  site-url: "https://bthek1.github.io/ROS2_Docs"
-  description: ""
+  title: ROS2_Docs
+  site-url: https://bthek1.github.io/ROS2_Docs
+  description: ''
   repo-branch: main
-  repo-url: "https://github.com/bthek1/ROS2_Docs"
-
+  repo-url: https://github.com/bthek1/ROS2_Docs
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
